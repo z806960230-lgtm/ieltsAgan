@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Genius",
+  "description": "A professional AI-powered IELTS Speaking evaluator with custom topics and detailed scoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,16 @@
+
+{
+  "short_name": "IELTS Genius",
+  "name": "IELTS Genius - AI Speaking Evaluator",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1902/1902611.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#f8fafc"
+}
